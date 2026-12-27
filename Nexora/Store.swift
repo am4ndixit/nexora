@@ -405,7 +405,7 @@ enum Session {
     private func lookForEarlier() {
         guard let now = installed else { return }
         let found = Earlier.find(in:Library.directory)
-        if Earlier.asks(last:Earlier.Copy(UserDefaults.standard.string(forKey:Self.copyKey)),now:now,found:!found.isEmpty) { earlier = found }
+        if !found.isEmpty { earlier = found }
         else { UserDefaults.standard.set(now.text,forKey:Self.copyKey) }
     }
     func keepEarlier() {
