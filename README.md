@@ -1,5 +1,9 @@
 # Nexora.
 
+<p align="center">
+  <img src="assets/nexora-logo.jpg" alt="Nexora. Logo" width="120" />
+</p>
+
 A minimal, Apple Silicon–native compatibility launcher for running your own local Windows/console game dumps on macOS via MetalFX Temporal upscaling and Frame Generation.
 
 > **Disclaimer & Asset Policy:** Nexora contains **zero** copyrighted game files, `.rpf` archives, executables, or proprietary assets. You must supply your own legally owned local game dump.
