@@ -55,7 +55,7 @@ struct Dashboard: View {
     private let clock = Timer.publish(every:2,on:.main,in:.common).autoconnect()
     private var main: some View {
         ZStack {
-            NewtonParticleBackground().ignoresSafeArea()
+            NewtonParticleBackground().frame(maxWidth:.infinity,maxHeight:.infinity).ignoresSafeArea()
             VStack(spacing:0) {
                 NewtonTopBar(store:store)
                 Group {

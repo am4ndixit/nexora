@@ -222,7 +222,7 @@ struct NexoraHUDView: View {
         window.toolbarStyle = .unified
         window.titlebarSeparatorStyle = .none
         window.appearance = NSAppearance(named:.darkAqua)
-        window.backgroundColor = NSColor(srgbRed:26/255,green:26/255,blue:25/255,alpha:1)
+        window.backgroundColor = .black
         window.isReleasedWhenClosed = false
         window.contentMinSize = Dashboard.smallest
         window.collectionBehavior = .fullScreenPrimary
