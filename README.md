@@ -20,7 +20,9 @@
 
 ---
 
-## Screenshots
+## Screenshots & Demo
+
+* **[Watch Setup & Gameplay Demo (MP4)](assets/nexora-demo.mp4)**
 
 ![Nexora. Graphics](assets/nexora-graphics.jpg)
 ![Nexora. Live HUD](assets/nexora-hud.jpg)
